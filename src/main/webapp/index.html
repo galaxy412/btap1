@@ -1,36 +1,51 @@
 <!DOCTYPE html>
-<!--
-Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
-Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
--->
 <html>
     <head>
-        <title> Dang KI Email </title>
+        <title>Survey</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-         <link rel="stylesheet" href="styles/main.css" type="text/css"/>
+        <link rel="stylesheet" href="styles/main.css" type="text/css"/>
     </head>
     <body>
-         <div class="container">
-            <h1>Survey</h1>
-        <p>if you have a moment,we'd appreciate it if you would fill out this
-            survey.</p>
-        <div class="title">write content</div>
-            <form action="emailList" method="post">
-                <input type="hidden" name="action" value="add">
+        <img src="murash.jpg" alt="Murach Logo" width="100" height="100">
+        <h1>Survey</h1>
+        <p>If you have a moment, we'd appreciate it if you would fill out this survey.</p>
 
-                <label>Email:</label>
-                <input type="email" name="email" required><br>
+        <h1>Your information:</h1>
+        <form action="emailList" method="post">
+            <input type="hidden" name="action" value="add">
 
-                <label>First Name:</label>
-                <input type="text" name="firstName" required><br>
+            <label>First Name:</label>
+            <input type="text" name="firstName" required><br><br>
 
-                <label>Last Name:</label>
-                <input type="text" name="lastName" required><br>
+            <label>Last Name:</label>
+            <input type="text" name="lastName" required><br><br>
 
-                <label>&nbsp;</label>
-                <input type="submit" value="Join Now" id="submit">
-            </form>
-        </div>
+            <label>Email:</label>
+            <input type="email" name="email" required><br><br>
+
+            <label>Date of Birth:</label>
+            <input type="text" name="dateOfBirth" required><br><br>
+
+            <h1>How did you hear about us?</h1>
+            <input type="radio" name="source" value="search" checked> Search engine
+            <input type="radio" name="source" value="word"> Word of mouth
+            <input type="radio" name="source" value="social"> Social Media
+            <input type="radio" name="source" value="other"> Other
+            <br><br>
+
+            <h1>Would you like to receive announcements about new CDs and special offers?</h1>
+            <input type="checkbox" name="offers" value="yes1"> YES, I'd like that.<br>
+            <input type="checkbox" name="emailOffers" value="yes2"> YES, please send me email announcements.<br><br>
+
+            <label>Please contact me by:</label>
+            <select name="contactMethod">
+                <option value="email">Email or postal mail</option>
+                <option value="emailOnly">Email only</option>
+                <option value="postalOnly">Postal mail only</option>
+            </select><br><br>
+
+            <input type="submit" value="Submit">
+        </form>
     </body>
 </html>
